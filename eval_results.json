@@ -1,0 +1,271 @@
+{
+  "n": 20,
+  "answered": 18,
+  "abstained": 2,
+  "correct": 17,
+  "accuracy_on_answered": 0.9444444444444444,
+  "accuracy_overall": 0.85,
+  "wrong_and_confident": 1,
+  "rows": [
+    {
+      "i": 1,
+      "body": "I'll pay the full 450 on the 15th, sorry for the delay.",
+      "truth": "promise_to_pay",
+      "result": {
+        "intent": "promise_to_pay",
+        "confidence": 0.99,
+        "evidence": "I'll pay the full 450 on the 15th, sorry for the delay.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"promise_to_pay\",\n  \"confidence\": 0.99,\n  \"evidence\": \"I'll pay the full 450 on the 15th, sorry for the delay.\"\n}"
+    },
+    {
+      "i": 2,
+      "body": "Can I set up a payment plan? I can do 200 a month starting March.",
+      "truth": "promise_to_pay",
+      "result": {
+        "intent": "promise_to_pay",
+        "confidence": 0.95,
+        "evidence": "I can do 200 a month starting March.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"promise_to_pay\",\n  \"confidence\": 0.95,\n  \"evidence\": \"I can do 200 a month starting March.\"\n}"
+    },
+    {
+      "i": 3,
+      "body": "Payment sent today, should clear by Friday.",
+      "truth": "promise_to_pay",
+      "result": {
+        "intent": "promise_to_pay",
+        "confidence": 0.95,
+        "evidence": "Payment sent today, should clear by Friday.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"promise_to_pay\",\n  \"confidence\": 0.95,\n  \"evidence\": \"Payment sent today, should clear by Friday.\"\n}"
+    },
+    {
+      "i": 4,
+      "body": "I lost my job in October and cannot pay anything this month.",
+      "truth": "hardship_claim",
+      "result": {
+        "intent": "hardship_claim",
+        "confidence": 0.95,
+        "evidence": "I lost my job in October and cannot pay anything this month.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"hardship_claim\",\n  \"confidence\": 0.95,\n  \"evidence\": \"I lost my job in October and cannot pay anything this month.\"\n}"
+    },
+    {
+      "i": 5,
+      "body": "My wife is in hospital and money is very tight right now.",
+      "truth": "hardship_claim",
+      "result": {
+        "intent": "hardship_claim",
+        "confidence": 0.95,
+        "evidence": "My wife is in hospital and money is very tight right now.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"hardship_claim\",\n  \"confidence\": 0.95,\n  \"evidence\": \"My wife is in hospital and money is very tight right now.\"\n}"
+    },
+    {
+      "i": 6,
+      "body": "We are on a fixed income and cannot manage the increase.",
+      "truth": "hardship_claim",
+      "result": {
+        "intent": "hardship_claim",
+        "confidence": 0.95,
+        "evidence": "We are on a fixed income and cannot manage the increase.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"hardship_claim\",\n  \"confidence\": 0.95,\n  \"evidence\": \"We are on a fixed income and cannot manage the increase.\"\n}"
+    },
+    {
+      "i": 7,
+      "body": "This is not my loan. I have never had an account with you.",
+      "truth": "wrong_party",
+      "result": {
+        "intent": "wrong_party",
+        "confidence": 0.99,
+        "evidence": "This is not my loan. I have never had an account with you.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"wrong_party\",\n  \"confidence\": 0.99,\n  \"evidence\": \"This is not my loan. I have never had an account with you.\"\n}"
+    },
+    {
+      "i": 8,
+      "body": "You have the wrong number. Please stop calling me.",
+      "truth": "wrong_party",
+      "result": {
+        "intent": "wrong_party",
+        "confidence": 0.95,
+        "evidence": "You have the wrong number. Please stop calling me.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"wrong_party\",\n  \"confidence\": 0.95,\n  \"evidence\": \"You have the wrong number. Please stop calling me.\"\n}"
+    },
+    {
+      "i": 9,
+      "body": "My father passed away in June. Please close this account.",
+      "truth": "wrong_party",
+      "result": {
+        "intent": "wrong_party",
+        "confidence": 0.95,
+        "evidence": "My father passed away in June. Please close this account.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"wrong_party\",\n  \"confidence\": 0.95,\n  \"evidence\": \"My father passed away in June. Please close this account.\"\n}"
+    },
+    {
+      "i": 10,
+      "body": "I never agreed to these fees. The balance is wrong.",
+      "truth": "dispute",
+      "result": {
+        "intent": "dispute",
+        "confidence": 0.95,
+        "evidence": "I never agreed to these fees. The balance is wrong.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"dispute\",\n  \"confidence\": 0.95,\n  \"evidence\": \"I never agreed to these fees. The balance is wrong.\"\n}"
+    },
+    {
+      "i": 11,
+      "body": "You are charging me twice for the same month.",
+      "truth": "dispute",
+      "result": {
+        "intent": "dispute",
+        "confidence": 0.95,
+        "evidence": "You are charging me twice for the same month.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"dispute\",\n  \"confidence\": 0.95,\n  \"evidence\": \"You are charging me twice for the same month.\"\n}"
+    },
+    {
+      "i": 12,
+      "body": "I dispute this debt entirely and want proof of the agreement.",
+      "truth": "dispute",
+      "result": {
+        "intent": "dispute",
+        "confidence": 0.95,
+        "evidence": "I dispute this debt entirely and want proof of the agreement.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"dispute\",\n  \"confidence\": 0.95,\n  \"evidence\": \"I dispute this debt entirely and want proof of the agreement.\"\n}"
+    },
+    {
+      "i": 13,
+      "body": "What is my current payoff amount?",
+      "truth": "question",
+      "result": {
+        "intent": "question",
+        "confidence": 0.95,
+        "evidence": "What is my current payoff amount?",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"question\",\n  \"confidence\": 0.95,\n  \"evidence\": \"What is my current payoff amount?\"\n}"
+    },
+    {
+      "i": 14,
+      "body": "How do I update my mailing address?",
+      "truth": "question",
+      "result": {
+        "intent": "question",
+        "confidence": 0.95,
+        "evidence": "How do I update my mailing address?",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"question\",\n  \"confidence\": 0.95,\n  \"evidence\": \"How do I update my mailing address?\"\n}"
+    },
+    {
+      "i": 15,
+      "body": "Can you send me a statement for last month?",
+      "truth": "question",
+      "result": {
+        "intent": "question",
+        "confidence": 0.95,
+        "evidence": "Can you send me a statement for last month?",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"question\",\n  \"confidence\": 0.95,\n  \"evidence\": \"Can you send me a statement for last month?\"\n}"
+    },
+    {
+      "i": 16,
+      "body": "I can pay 300 by the end of this week.",
+      "truth": "promise_to_pay",
+      "result": {
+        "intent": "promise_to_pay",
+        "confidence": 0.98,
+        "evidence": "I can pay 300 by the end of this week.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"promise_to_pay\",\n  \"confidence\": 0.98,\n  \"evidence\": \"I can pay 300 by the end of this week.\"\n}"
+    },
+    {
+      "i": 17,
+      "body": "Nobody told me about the rate change, I want an explanation.",
+      "truth": "dispute",
+      "result": {
+        "intent": "question",
+        "confidence": 0.95,
+        "evidence": "Nobody told me about the rate change, I want an explanation.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"question\",\n  \"confidence\": 0.95,\n  \"evidence\": \"Nobody told me about the rate change, I want an explanation.\"\n}"
+    },
+    {
+      "i": 18,
+      "body": "I am currently unemployed and looking for work.",
+      "truth": "hardship_claim",
+      "result": {
+        "intent": "hardship_claim",
+        "confidence": 0.95,
+        "evidence": "I am currently unemployed and looking for work.",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"hardship_claim\",\n  \"confidence\": 0.95,\n  \"evidence\": \"I am currently unemployed and looking for work.\"\n}"
+    },
+    {
+      "i": 19,
+      "body": "Please remove my number from your list.",
+      "truth": "wrong_party",
+      "result": {
+        "intent": null,
+        "confidence": 0.9,
+        "evidence": "",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"unclassified\",\n  \"confidence\": 0.9,\n  \"evidence\": \"Please remove my number from your list.\"\n}"
+    },
+    {
+      "i": 20,
+      "body": "Thanks, got the statement. Will review it.",
+      "truth": "question",
+      "result": {
+        "intent": null,
+        "confidence": 0.9,
+        "evidence": "",
+        "reason": "ok",
+        "attempts": 1
+      },
+      "raw": "{\n  \"intent\": \"unclassified\",\n  \"confidence\": 0.9,\n  \"evidence\": \"Thanks, got the statement. Will review it.\"\n}"
+    }
+  ]
+}
